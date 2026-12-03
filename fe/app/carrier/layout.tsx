@@ -1,0 +1,7 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import type { ReactNode } from "react"
+import { AppShell } from "@/components/layout/AppShell"
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <AppShell role="carrier">{children}</AppShell>
+}
